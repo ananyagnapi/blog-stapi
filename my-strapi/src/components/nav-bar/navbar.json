@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_nav_bar_navbars",
+  "info": {
+    "displayName": "Navbar"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

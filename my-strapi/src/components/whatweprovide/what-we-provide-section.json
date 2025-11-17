@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_whatweprovide_what_we_provide_sections",
+  "info": {
+    "displayName": "what-we-provide-section"
+  },
+  "options": {},
+  "attributes": {
+    "logo": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    }
+  },
+  "config": {}
+}

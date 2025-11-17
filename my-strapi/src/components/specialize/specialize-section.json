@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_specialize_specialize_sections",
+  "info": {
+    "displayName": "specialize-section"
+  },
+  "options": {},
+  "attributes": {
+    "bg": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    }
+  },
+  "config": {}
+}

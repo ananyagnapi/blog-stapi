@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_how_we_work_how_we_works",
+  "info": {
+    "displayName": "How We Work"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "order": {
+      "type": "integer"
+    }
+  },
+  "config": {}
+}

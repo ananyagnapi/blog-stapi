@@ -1,0 +1,25 @@
+{
+  "kind": "singleType",
+  "collectionName": "applogos",
+  "info": {
+    "singularName": "applogo",
+    "pluralName": "applogos",
+    "displayName": "Applogo"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Navbar": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}
